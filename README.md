@@ -1,0 +1,8 @@
+# Meu-blog
+<!DOCTYPE html><html lang="pt-br"><head>   
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>blog</title></head><body>main {background-color: #FFFFFF;color: #183C63;}  <header> 
+    <h1>Meu blog tech</h1><P>Vou compartilhar conhecimentos sobre programação e IA</P>
+</header></main><h2>Meu primeiro post</h2><p>Por:Gabrielly Pfeifer sloboda</p><p>
+  Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da áreade IA.</p><main></body></html>
